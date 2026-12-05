@@ -42,7 +42,7 @@ cluster_admin_arns = [
 
 # ---- GitOps -------------------------------------------------------------------
 # EDIT for your fork: Argo CD deploys gitops/ from this repository + branch.
-gitops_repo_url = "https://github.com/YOUR-GITHUB-USER/YOUR-REPO.git"
+gitops_repo_url = "https://github.com/Grace-debug-bit/AWSAI0PsTelugupickles.git"
 gitops_revision = "main"
 
 # ---- DNS (optional) -----------------------------------------------------------
