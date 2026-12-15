@@ -113,7 +113,7 @@ Then we actually build the project. You'll see:
 ---
 
 ### Part 4 — AIOps Integration
-[`projects/aiops-assistant/README.md`](projects/aiops-assistant/README.md) · hands-on: stops 12–14 of [`student-guide.html`](student-guide.html)
+[`projects/aiops-assistant/README.md`](projects/aiops-assistant/README.md) ·
 
 Finally, we explore how AI helps with:
 
@@ -124,26 +124,7 @@ Finally, we explore how AI helps with:
 
 Because modern DevOps is no longer just automation — it's **automation + intelligence**.
 
----
 
-## Bonus Challenge
-
-You'll get access to this entire repository.
-
-But there's a catch.
-
-The repository includes **intentional issues and troubleshooting tasks**.
-
-Why? Because AI has made things easier. But if you want to grow as an engineer, you must learn how to break systems, debug systems, and fix systems.
-
-Once you implement the project:
-
-1. Fork the repository
-2. Deploy the system
-3. Troubleshoot the issues
-4. Share what you learned — and tag me so I know you're building along
-
----
 
 ## Tech Stack
 
